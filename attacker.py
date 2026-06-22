@@ -16,7 +16,7 @@ import time
 
 SERVER  = "server.py"
 CHARSET = string.ascii_letters + string.digits + string.punctuation
-REPS_CHAR = 30   # mesures par candidat (médiane → réduit le bruit)
+REPS_CHAR = 30  # médiane sur N mesures pour absorber le bruit système
 REPS_LEN  = 15
 MAX_LEN   = 20
 

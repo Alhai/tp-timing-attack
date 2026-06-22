@@ -14,9 +14,7 @@ SECRET = "s3cr3t!"
 
 
 def constant_time_compare(provided: str, secret: str) -> bool:
-    # hmac.compare_digest() parcourt toujours les deux chaînes en entier
-    # et accumule les différences bit à bit sans early exit.
-    # Le temps d'exécution dépend uniquement de la longueur, jamais du contenu.
+    # compare_digest() garantit un temps constant : pas d'early exit, pas de branche sur les données
     return hmac.compare_digest(
         provided.encode("utf-8"),
         secret.encode("utf-8"),

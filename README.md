@@ -24,7 +24,7 @@ Le but est de :
 Python 3.10+ requis. Aucune dépendance externe — uniquement la bibliothèque standard.
 
 ```bash
-git clone <url-du-depot>
+git clone git@github.com:Alhai/tp-timing-attack.git
 cd tp-timing-attack
 python --version   # doit afficher 3.10 ou supérieur
 ```

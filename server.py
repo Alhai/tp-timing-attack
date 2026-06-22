@@ -18,10 +18,7 @@ def vulnerable_compare(provided: str, secret: str) -> bool:
         return False
 
     for a, b in zip(provided, secret):
-        # Délai par caractère pour amplifier le signal temporel (démo).
-        # Dans un vrai système ce délai est d'ordre nanosecondes,
-        # mais l'arrêt précoce reste exploitable statistiquement.
-        time.sleep(0.002)
+        time.sleep(0.002)  # amplifie le signal temporel pour la démo
         if a != b:
             return False  # arrêt précoce → fuite d'information
     return True
